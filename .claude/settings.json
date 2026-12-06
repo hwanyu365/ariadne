@@ -49,7 +49,8 @@
       "Bash(*HOOKSPATH*)",
       "Bash(*GIT_CONFIG*)",
       "Bash(git *commit-tree*)",
-      "Bash(git *hash-object*)"
+      "Bash(git *hash-object*)",
+      "Edit(//**/.adk/auto-owner)"
     ]
   },
   "hooks": {
